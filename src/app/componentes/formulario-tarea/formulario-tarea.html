@@ -1,0 +1,93 @@
+<section class="bg-white max-w-2xl mx-auto p-8 rounded-xl shadow-md border border-gray-200">
+    
+    <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b pb-2">Crea una nueva tarea</h2>
+
+    <form>
+        
+        <div class="mb-4">
+            <label for="nombre" class="block text-gray-700 font-bold mb-2">Nombre tarea:</label>
+            <input 
+                type="text" 
+                id="nombre" 
+                class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:border-teal-500 focus:ring-1 focus:ring-teal-500"
+                placeholder="Ej: Comprar pan"
+            >
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+            <div>
+                <label for="inicio" class="block text-gray-700 font-bold mb-2">Fecha inicio:</label>
+                <input 
+                    type="date" 
+                    id="inicio" 
+                    class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:border-teal-500 focus:ring-1 focus:ring-teal-500"
+                >
+            </div>
+            <div>
+                <label for="fin" class="block text-gray-700 font-bold mb-2">Fecha fin:</label>
+                <input 
+                    type="date" 
+                    id="fin" 
+                    class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:border-teal-500 focus:ring-1 focus:ring-teal-500"
+                >
+            </div>
+        </div>
+
+        <fieldset class="mb-4">
+    
+            <legend class="block text-gray-700 font-bold mb-2">Prioridad:</legend>
+            
+            <div class="flex gap-6">
+                
+                <div class="flex items-center">
+                    <input type="radio" id="p-alta" name="prioridad" class="w-4 h-4 text-teal-600 focus:ring-teal-500">
+                    <label for="p-alta" class="ml-2 text-gray-700">Alta</label>
+                </div>
+
+                <div class="flex items-center">
+                    <input type="radio" id="p-media" name="prioridad" class="w-4 h-4 text-teal-600 focus:ring-teal-500" checked>
+                    <label for="p-media" class="ml-2 text-gray-700">Media</label>
+                </div>
+
+                <div class="flex items-center">
+                    <input type="radio" id="p-baja" name="prioridad" class="w-4 h-4 text-teal-600 focus:ring-teal-500">
+                    <label for="p-baja" class="ml-2 text-gray-700">Baja</label>
+                </div>
+
+            </div>
+        </fieldset>
+
+        <div class="mb-4">
+            <label for="estado" class="block text-gray-700 font-bold mb-2">Estado:</label>
+            <select id="estado" class="w-full border border-gray-300 rounded-lg p-2 bg-white focus:outline-none focus:border-teal-500 focus:ring-1 focus:ring-teal-500">
+                <option value="todo">Por realizar</option>
+                <option value="doing">En proceso</option>
+                <option value="done">Completada</option>
+            </select>
+        </div>
+
+        <div class="mb-8">
+            <label for="desc" class="block text-gray-700 font-bold mb-2">Descripción:</label>
+            <textarea 
+                id="desc" 
+                rows="4" 
+                class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:border-teal-500 focus:ring-1 focus:ring-teal-500"
+            ></textarea>
+        </div>
+
+        <div class="flex justify-end gap-3">
+            
+            <app-boton
+                texto="Limpiar" 
+                tipo="button" >
+            </app-boton>
+
+            <app-boton 
+                texto="Crear" 
+                tipo="submit">
+            </app-boton>
+
+        </div>
+
+    </form>
+</section>

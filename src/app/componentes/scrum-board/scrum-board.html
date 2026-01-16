@@ -1,0 +1,45 @@
+<section id="scrum" class="p-5" aria-label="Tablero Scrum">
+    
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <div class="divFaseScrum">
+            <h3 class="text-xl font-bold text-center mb-4 uppercase text-gray-700 border-b-2 border-red-400 pb-2">
+                To-Do
+            </h3>
+            
+            <app-scrum-card
+                imagen="\imagenes\andrew-neel-cckf4TsHAuw-unsplash.jpg"
+                altText="Imagen TO-DO"
+                titulo="Planificación Inicial"
+                descripcion="Lorem ipsum dolor sit amet et delectius accomvmondare ivis consul copiosae">
+            </app-scrum-card>
+        </div>
+
+        <div class="divFaseScrum">
+            <h3 class="text-xl font-bold text-center mb-4 uppercase text-gray-700 border-b-2 border-yellow-400 pb-2">
+                Doing
+            </h3>
+
+            <app-scrum-card
+                imagen="\imagenes\austin-distel-gUIJ0YszPig-unsplash.jpg"
+                altText="Imagen Doing"
+                titulo="Desarrollo Frontend"
+                descripcion="Lorem ipsum dolor sit amet et delectius accomvmondare ivis consul copiosae">
+            </app-scrum-card>
+        </div>
+
+        <div class="divFaseScrum">
+            <h3 class="text-xl font-bold text-center mb-4 uppercase text-gray-700 border-b-2 border-green-400 pb-2">
+                Do (Done)
+            </h3>
+
+            <app-scrum-card
+                imagen="\imagenes\istockphoto-1250306389-1024x1024.jpg"
+                altText="Imagen Do"
+                titulo="Entrega Final"
+                descripcion="Lorem ipsum dolor sit amet et delectius accomvmondare ivis consul copiosae">
+            </app-scrum-card>
+        </div>
+
+    </div>
+</section>
